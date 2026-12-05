@@ -27,8 +27,8 @@ logging.basicConfig(
 BOT_TOKEN = "8705109533:AAHhAjLP1F12mE-mpK31pkNzX0iJOKKlMxc"
 ADMIN_ID = 7825563654
 ADMIN_USERNAME = "Bexr7z"
-    os.getenv("TELEGRAM_ADMIN_USERNAME")
-    or os.getenv("ADMIN_USERNAME", "Bexr7zz")
+
+
 ).lstrip("@")
 PREMIUM_DAYS = 30
 NOTIFY_BEFORE_DAYS = 3
