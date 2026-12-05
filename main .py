@@ -24,12 +24,9 @@ logging.basicConfig(
 )
 
 # Token va admin ID endi muhit o'zgaruvchilaridan olinadi (kodga yozilmaydi).
-BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-ADMIN_ID = int(os.getenv("TELEGRAM_ADMIN_ID", "7825563654"))
-ADMIN_USERNAME = (
-    os.getenv("TELEGRAM_ADMIN_USERNAME")
-    or os.getenv("ADMIN_USERNAME", "Bexr7zz")
-).lstrip("@")
+BOT_TOKEN = "8705109533:AAHhAjLP1F12mE-mpK31pkNzX0iJOKKlMxc"
+ADMIN_ID = 7825563654
+ADMIN_USERNAME = "Bexr7z"
 PREMIUM_DAYS = 30
 NOTIFY_BEFORE_DAYS = 3
 PAGE_SIZE = 10
